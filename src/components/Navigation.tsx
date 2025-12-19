@@ -23,7 +23,7 @@ export const Navigation = () => {
       >
         <div className="max-w-screen-2xl mx-auto px-8 py-6 flex items-center justify-between">
           <div className="text-white text-2xl font-light tracking-[0.3em]">
-            NEXUS
+            Glamour Time
           </div>
 
           <button

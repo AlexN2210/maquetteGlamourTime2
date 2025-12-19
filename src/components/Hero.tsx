@@ -15,14 +15,14 @@ export const Hero = () => {
 
       <div className="relative z-20 h-full flex flex-col items-center justify-center text-white px-6">
         <h1 className="text-[4rem] md:text-[7rem] lg:text-[9rem] font-light tracking-[0.2em] mb-8 opacity-0 animate-fade-in-up">
-          NEXUS
+          GLAMOUR TIME
         </h1>
         <p className="text-lg md:text-xl font-light tracking-[0.3em] opacity-0 animate-fade-in-up-delay mb-16 text-gray-300">
-          TIME REDEFINED
+        Le temps, autrement
         </p>
         <button className="opacity-0 animate-fade-in-up-delay-2 group">
           <span className="text-sm tracking-[0.3em] border border-white/30 px-8 py-3 hover:bg-white hover:text-black transition-all duration-500">
-            DISCOVER
+          Découvrir
           </span>
         </button>
       </div>

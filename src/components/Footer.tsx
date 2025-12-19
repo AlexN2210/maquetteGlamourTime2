@@ -4,7 +4,7 @@ export const Footer = () => {
       <div className="max-w-screen-xl mx-auto">
         <div className="grid md:grid-cols-3 gap-12 mb-16">
           <div>
-            <h3 className="text-2xl font-light tracking-[0.3em] mb-6">NEXUS</h3>
+            <h3 className="text-2xl font-light tracking-[0.3em] mb-6">GLAMOUR TIME</h3>
             <p className="text-sm text-gray-500 font-light leading-relaxed">
               Redefining contemporary horology through innovation and artistry.
             </p>
@@ -12,7 +12,7 @@ export const Footer = () => {
 
           <div>
             <h4 className="text-xs tracking-[0.3em] mb-6 text-gray-500">
-              EXPLORE
+              EXPLORER
             </h4>
             <ul className="space-y-3">
               {['Collection', 'Craftsmanship', 'Heritage', 'Boutiques'].map((item) => (
@@ -43,7 +43,7 @@ export const Footer = () => {
 
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-gray-600 tracking-wider">
-            © 2024 NEXUS. ALL RIGHTS RESERVED.
+            © 2025 GLAMOUR TIME. ALL RIGHTS RESERVED.
           </p>
           <div className="flex gap-8">
             <button className="text-xs text-gray-600 hover:text-gray-400 transition-colors tracking-wider">

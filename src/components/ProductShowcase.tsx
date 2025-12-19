@@ -3,14 +3,14 @@ import { useEffect, useRef, useState } from 'react';
 const watches = [
   {
     id: 1,
-    name: 'MERIDIAN',
+    name: 'MICHAEL KORS',
     tagline: 'The essence of precision',
     image: 'https://images.pexels.com/photos/277390/pexels-photo-277390.jpeg?auto=compress&cs=tinysrgb&w=1920',
     details: 'Automatic movement • 42mm • Sapphire crystal',
   },
   {
     id: 2,
-    name: 'SOLSTICE',
+    name: 'BURBERRY',
     tagline: 'Where art meets engineering',
     image: 'https://images.pexels.com/photos/125779/pexels-photo-125779.jpeg?auto=compress&cs=tinysrgb&w=1920',
     details: 'Swiss movement • 40mm • Titanium case',
@@ -109,7 +109,7 @@ export const ProductShowcase = () => {
                     }`}
                   >
                     <span className="text-sm tracking-[0.3em] border border-white/30 px-8 py-3 hover:bg-white hover:text-black transition-all duration-500 inline-block">
-                      EXPLORE
+                      EXPLORER
                     </span>
                   </button>
                 </div>
